@@ -1,0 +1,11 @@
+/vendor/
+/config/database.local.php
+/.env
+/.env.*
+!/.env.example
+/.vercel/
+/public/uploads/proofs/*
+!/public/uploads/proofs/.htaccess
+!/public/uploads/proofs/sample-proof-h2m6.png
+
+/config/storage.local.php

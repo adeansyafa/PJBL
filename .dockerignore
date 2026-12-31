@@ -1,0 +1,11 @@
+.git
+.vercel
+.env
+.env.*
+vendor
+config/*.local.php
+public/uploads
+legacy_mysql
+tests
+*.sql
+*.zip

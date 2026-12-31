@@ -1,0 +1,16 @@
+{
+  "name": "orders-express/logistics-tracking",
+  "description": "Orders Express - Sistem Logistik & Pelacakan Pengiriman Barang Lokal (PjBL Pemrograman Web)",
+  "type": "project",
+  "require": {
+    "php": ">=8.1",
+    "ext-pdo": "*",
+    "ext-fileinfo": "*",
+    "ext-pdo_pgsql": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/"
+    }
+  }
+}
